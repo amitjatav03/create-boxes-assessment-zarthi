@@ -5,10 +5,11 @@ let boxContainer = document.querySelector("#box-container");
 let boxesNumber = document.querySelector("#boxes-number");
 let boxWidth = document.querySelector("#box-width");
 let boxHeight = document.querySelector("#box-height");
+let boxRadius = document.querySelector("#box-radius");
 let boxColor = document.querySelector("#box-color");
 let boxText = document.querySelector("#box-text");
 let textColor = document.querySelector("#text-color");
-let boxGap = document.querySelector("#box-gap")
+let boxGap = document.querySelector("#box-gap");
 
 // creating box info object
 let boxData = {};
@@ -30,6 +31,7 @@ boxForm.addEventListener('submit', (e) => {
     boxData.boxWidth = boxWidth.value;
     boxData.boxHeight = boxHeight.value;
     boxData.boxText = boxText.value;
+    boxData.boxRadius = boxRadius.value;
 
     let textColorValid = textColor.value.match(colorRegex);
     let boxColorValid = boxColor.value.match(colorRegex);
@@ -58,13 +60,14 @@ boxForm.addEventListener('submit', (e) => {
     for(let i=0; i<boxData.boxesNumber; i++) {
         // creating box
         let box = document.createElement("div");
-
+        console.log(boxRadius)
         box.classList.add("box");
 
         box.innerText = boxData.boxText;
         box.style.width = `${boxData.boxWidth}px`;
         box.style.height = `${boxData.boxHeight}px`;
         box.style.backgroundColor = boxData.boxColor;
+        box.style.borderRadius = `${boxData.boxRadius}px`
         box.style.color = boxData.textColor;
         boxContainer.style.gap = `${boxData.boxGap}px`;
 

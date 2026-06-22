@@ -84,12 +84,13 @@ form {
     flex-wrap: wrap;
     align-content: start;
     padding: 2rem;
+    border: 2px solid rgb(164, 164, 164);
 }
 
 .box {
-    border-radius: 10px;
     font-size: 2rem;
     display: flex;
+    font-family: gilroy-bold;
     justify-content: center;
     align-items: center;
 }
