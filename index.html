@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Boxes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <h1 id="title">Create Boxes</h1>
+
+        <form id="box-form" action="">
+            <div class="fields">
+                <label for="boxes-number">Number of Boxes: </label>
+                <input min="1" type="number" id="boxes-number" required>
+            </div>
+
+            <div class="fields">
+                <label for="box-width">Width(px): </label>
+                <input type="number" id="box-width" required>
+            </div>
+
+            <div class="fields">
+                <label for="box-height">Height(px): </label>
+                <input type="number" id="box-height" required>
+            </div>
+
+            <div class="fields">
+                <label for="box-color">Background Color (in Hexcode): </label>
+                <input type="text" id="box-color">
+                <span class="validate-error" id="box-color-error">Invalid Color Code</span>
+            </div>
+            
+
+            <div class="fields">
+                <label for="box-text">Box Text: </label>
+                <input type="text" id="box-text">
+            </div>
+
+            <div class="fields">
+                <label for="text-color">Text Color (in Hexcode): </label>
+                <input type="text" id="text-color">
+                <span class="validate-error" id="text-color-error">Invalid Color Code</span>
+            </div>
+
+            <div class="fields">
+                <label for="box-gap">Gap Between Boxes (px): </label>
+                <input type="number" id="box-gap" required>
+            </div>
+
+            <button id="submit-btn">Generate Button</button>
+        </form>
+
+        <div id="box-container">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
